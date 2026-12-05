@@ -151,10 +151,12 @@ class cfgVehicles
   class OPTRE_UNSC_MH_144S_Falcon;
   class AET_F_catapult_O_ONI_MH_144_Falcon_base_1 : OPTRE_UNSC_MH_144S_Falcon
   {
+	scope=0;
 	class Turrets;
   };
   class AET_F_catapult_O_ONI_MH_144_Falcon_base_2 : AET_F_catapult_O_ONI_MH_144_Falcon_base_1
   {
+	scope=0;
 	class Turrets : Turrets
 	{
 		class LeftDoorGun;
