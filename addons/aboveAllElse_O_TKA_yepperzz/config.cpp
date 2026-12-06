@@ -1,4 +1,4 @@
-class cfgPatches
+class CfgPatches
 {
   class AET_F_aboveAllElse_O_TKA_yepperzz
   {
@@ -10,7 +10,7 @@ class cfgPatches
   };
 };
 
-class cfgFactionClasses
+class CfgFactionClasses
 {
   class AET_F_aboveAllElse_O_TKA_yepperzz
   {
@@ -22,7 +22,7 @@ class cfgFactionClasses
 };
 
 
-class cfgWeapons
+class CfgWeapons
 {
 	class UniformItem;
 	class UK3CB_TKA_B_U_CombatUniform_01_WDL;
@@ -32,7 +32,7 @@ class cfgWeapons
 		scope=2;
 		scopeArsenal=2;
 		weaponPoolAvailable=1;
-		class itemInfo : UniformItem
+		class ItemInfo : UniformItem
 		{
 			uniformClass= "AET_F_aboveAllElse_O_TKA_Infantry_U_01";
 			containerClass="Supply40";
@@ -198,7 +198,7 @@ class cfgWeapons
 
 };
 
-class cfgVehicles
+class CfgVehicles
 {
 	class UK3CB_TKA_B_Infantry_U_01;
 
@@ -737,8 +737,8 @@ class cfgVehicles
 
 };
 
-//////////////// Paste cfgGroups after this line //////////////// 
-class cfgGroups
+//////////////// Paste CfgGroups after this line //////////////// 
+class CfgGroups
 {  
   class EAST
   {

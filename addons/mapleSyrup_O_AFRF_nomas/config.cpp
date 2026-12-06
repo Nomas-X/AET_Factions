@@ -1,4 +1,4 @@
-class cfgPatches
+class CfgPatches
 {
   class AET_F_mapleSyrup_O_AFRF_nomas
   {
@@ -10,7 +10,7 @@ class cfgPatches
   };
 };
 
-class cfgFactionClasses
+class CfgFactionClasses
 {
   class AET_F_mapleSyrup_O_AFRF_nomas
   {
@@ -21,7 +21,7 @@ class cfgFactionClasses
   };
 };
 
-class cfgVehicles
+class CfgVehicles
 {
   class RHS_T50_vvs_generic;
   class RHS_T50_vvs_blueonblue;

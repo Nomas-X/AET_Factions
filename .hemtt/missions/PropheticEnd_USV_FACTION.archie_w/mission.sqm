@@ -12,7 +12,7 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=177;
+		nextID=214;
 	};
 	class MarkerIDProvider
 	{
@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={2811.196,49.089439,4517.7383};
-		dir[]={-0.034488324,-0.48262364,0.87514865};
-		up[]={-0.01900474,0.87582785,0.48224938};
-		aside[]={0.99922448,0,0.039377972};
+		pos[]={2807.3203,103.13196,4461.7202};
+		dir[]={-0.032928869,-0.73359281,0.67880517};
+		up[]={-0.035544977,0.67958695,0.73273385};
+		aside[]={0.99883246,-1.7294951e-08,0.048454024};
 	};
 };
 binarizationWanted=0;
@@ -31,7 +31,7 @@ sourceName="propheticend_usv_faction";
 addons[]=
 {
 	"CUP_WheeledVehicles_Stryker",
-	"AET_F_propheticEnd_B_USV_plaquer"
+	"CUP_WheeledVehicles_Coyote"
 };
 class AddonsMetaData
 {
@@ -45,8 +45,8 @@ class AddonsMetaData
 		};
 		class Item1
 		{
-			className="AET_F_propheticEnd_B_USV_plaquer";
-			name="AET_F_propheticEnd_B_USV_plaquer";
+			className="CUP_WheeledVehicles_Coyote";
+			name="CUP_WheeledVehicles_Coyote";
 		};
 	};
 };
@@ -104,7 +104,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=2;
+		items=3;
 		class Item0
 		{
 			dataType="Object";
@@ -124,20 +124,29 @@ class Mission
 		};
 		class Item1
 		{
+			dataType="Group";
+			side="West";
+			class Attributes
+			{
+			};
+			id=177;
+			atlOffset=44.220001;
+		};
+		class Item2
+		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={2796.4548,41.034939,4541.9521};
-				angles[]={0.046631888,0,6.2815294};
+				position[]={2797.009,40.995171,4544.0137};
+				angles[]={0.044969428,0,6.2815294};
 			};
 			side="Empty";
 			flags=4;
 			class Attributes
 			{
 			};
-			id=169;
-			type="AET_F_propheticEnd_B_USV_M1126_ICV_M2_Woodland";
-			atlOffset=0.00050735474;
+			id=186;
+			type="CUP_B_BAF_Coyote_L2A1_W";
 		};
 	};
 };

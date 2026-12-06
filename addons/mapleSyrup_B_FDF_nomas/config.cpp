@@ -1,4 +1,4 @@
-class cfgPatches
+class CfgPatches
 {
   class AET_F_mapleSyrup_B_FDF_nomas
   {
@@ -10,7 +10,7 @@ class cfgPatches
   };
 };
 
-class cfgFactionClasses
+class CfgFactionClasses
 {
   class AET_F_mapleSyrup_B_FDF_nomas
   {
@@ -21,7 +21,7 @@ class cfgFactionClasses
   };
 };
 
-class cfgWeapons
+class CfgWeapons
 {
 	class UniformItem;
 	class U_I_E_Uniform_01_F;
@@ -37,7 +37,7 @@ class cfgWeapons
 		scopeArsenal=2;
 		weaponPoolAvailable=1;
 		displayName = "FDF Combat Fatigues [Winter]";
-		class itemInfo : UniformItem
+		class ItemInfo : UniformItem
 		{
 			uniformClass= "AET_F_mapleSyrup_B_FDF_combatUniform_winter";
 			containerClass="Supply40";
@@ -120,7 +120,7 @@ class cfgWeapons
   };
 };
 
-class cfgVehicles
+class CfgVehicles
 {
 	class I_E_Uniform_01_F;
 
@@ -313,4 +313,4 @@ class cfgVehicles
 
 };
 
-//////////////// Paste cfgGroups after this line //////////////// 
+//////////////// Paste CfgGroups after this line //////////////// 

@@ -1,4 +1,4 @@
-class cfgPatches
+class CfgPatches
 {
   class AET_F_redJasmine_O_TNME_plaquer
   {
@@ -10,7 +10,7 @@ class cfgPatches
   };
 };
 
-class cfgFactionClasses
+class CfgFactionClasses
 {
   class AET_F_redJasmine_O_TNME_plaquer
   {
@@ -22,7 +22,7 @@ class cfgFactionClasses
 };
 
 
-class cfgWeapons
+class CfgWeapons
 {
 	class UniformItem;
 	class vnx_b_uniform_macv_04_19;
@@ -33,7 +33,7 @@ class cfgWeapons
 		scopeArsenal=2;
 		weaponPoolAvailable=1;
 		displayName = "BDU MACV 4 (Thai Tiger)";
-		class itemInfo : UniformItem
+		class ItemInfo : UniformItem
 		{
 			uniformClass= "AET_F_redJasmine_O_TNME_macv_04_19";
 			containerClass="Supply70";
@@ -47,7 +47,7 @@ class cfgWeapons
 		scopeArsenal=2;
 		weaponPoolAvailable=1;
 		displayName = "K2B USMC Jet Crew (Tiger)";
-		class itemInfo : UniformItem
+		class ItemInfo : UniformItem
 		{
 			uniformClass= "AET_F_redJasmine_O_TNME_k2b_01_04";
 			containerClass="Supply70";
@@ -164,7 +164,7 @@ class cfgWeapons
 
 };
 
-class cfgVehicles
+class CfgVehicles
 {
   class vnx_b_men_usaf_07;
   class vn_b_men_jetpilot_11;
@@ -1500,8 +1500,8 @@ class cfgVehicles
     class TransportWeapons{};
   };
 };
-//////////////// Paste cfgGroups after this line //////////////// 
-class cfgGroups
+//////////////// Paste CfgGroups after this line //////////////// 
+class CfgGroups
 {  
   class EAST
   {
