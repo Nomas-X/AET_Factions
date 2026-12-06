@@ -1,4 +1,4 @@
-class cfgPatches
+class CfgPatches
 {
   class AET_F_silverBullet_I_FIA_tiny
   {
@@ -10,7 +10,7 @@ class cfgPatches
   };
 };
 
-class cfgWeapons
+class CfgWeapons
 {
 	class UniformItem;
 	class U_BG_Guerrilla_6_1;
@@ -21,7 +21,7 @@ class cfgWeapons
 		scopeArsenal=2;
 		weaponPoolAvailable=1;
 		displayName = "Guerilla Apparel [Yepperzz]";
-		class itemInfo : UniformItem
+		class ItemInfo : UniformItem
 		{
 			uniformClass= "AET_F_silverBullet_I_FIA_guerillaApparel_yepperzz";
 			containerClass="Supply30";
@@ -32,7 +32,7 @@ class cfgWeapons
 
 };
 
-class cfgVehicles
+class CfgVehicles
 {
 	class B_G_Soldier_LAT_F;
 
@@ -48,4 +48,4 @@ class cfgVehicles
 
 };
 
-//////////////// Paste cfgGroups after this line //////////////// 
+//////////////// Paste CfgGroups after this line //////////////// 

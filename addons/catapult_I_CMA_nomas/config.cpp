@@ -1,4 +1,4 @@
-class cfgPatches
+class CfgPatches
 {
   class AET_F_catapult_I_CMA_nomas
   {
@@ -18,7 +18,7 @@ class CfgEditorCategories
     };
 };
 
-class cfgFactionClasses
+class CfgFactionClasses
 {
   class AET_F_catapult_I_CMA_nomas
   {
@@ -29,7 +29,7 @@ class cfgFactionClasses
   };
 };
 
-class cfgWeapons
+class CfgWeapons
 {
 	class UniformItem;
 	class U_I_CombatUniform;
@@ -42,7 +42,7 @@ class cfgWeapons
 		scopeArsenal=2;
 		weaponPoolAvailable=1;
 		displayName = "CMA Combat Fatigues [Woodland]";
-		class itemInfo : UniformItem
+		class ItemInfo : UniformItem
 		{
 			uniformClass= "AET_F_catapult_I_CMA_combatUniform_woodland";
 			containerClass="Supply40";
@@ -56,7 +56,7 @@ class cfgWeapons
 		scopeArsenal=2;
 		weaponPoolAvailable=1;
 		displayName = "CMA Combat Fatigues (Rolled Up) [Woodland]";
-		class itemInfo : UniformItem
+		class ItemInfo : UniformItem
 		{
 			uniformClass= "AET_F_catapult_I_CMA_combatUniform_shortsleeve_woodland";
 			containerClass="Supply40";
@@ -70,7 +70,7 @@ class cfgWeapons
 		scopeArsenal=2;
 		weaponPoolAvailable=1;
 		displayName = "CMA Combat Fatigues (Tank Top) [Woodland]";
-		class itemInfo : UniformItem
+		class ItemInfo : UniformItem
 		{
 			uniformClass= "AET_F_catapult_I_CMA_combatUniform_tankTop_woodland";
 			containerClass="Supply40";
@@ -188,7 +188,7 @@ class cfgWeapons
 
 };
 
-class cfgVehicles
+class CfgVehicles
 {
   class I_soldier_F;
   class I_Soldier_lite_F;
@@ -641,9 +641,9 @@ class cfgVehicles
 
 };
 
-//////////////// Paste cfgGroups after this line //////////////// 
+//////////////// Paste CfgGroups after this line //////////////// 
 
-class cfgGroups
+class CfgGroups
 {  
   class INDEP
   {

@@ -1,4 +1,4 @@
-class cfgPatches
+class CfgPatches
 {
   class AET_F_remalAlGhaib_B_UNA_nomas
   {
@@ -10,7 +10,7 @@ class cfgPatches
   };
 };
 
-class cfgFactionClasses
+class CfgFactionClasses
 {
   class AET_F_remalAlGhaib_B_UNA_nomas
   {
@@ -22,7 +22,7 @@ class cfgFactionClasses
 };
 
 
-class cfgWeapons
+class CfgWeapons
 {
   class arifle_Velko_50rnd_MRCO_lxWS;
   class hgun_ACPC2_F;
@@ -137,7 +137,7 @@ class cfgWeapons
 
 };
 
-class cfgVehicles
+class CfgVehicles
 {
   class B_UN_Soldier_TL_lxWS;
   class B_UN_Soldier_GL_lxWS;
@@ -369,8 +369,8 @@ class cfgVehicles
 
 };
 
-//////////////// Paste cfgGroups after this line //////////////// 
-class cfgGroups
+//////////////// Paste CfgGroups after this line //////////////// 
+class CfgGroups
 {  
   class WEST
   {

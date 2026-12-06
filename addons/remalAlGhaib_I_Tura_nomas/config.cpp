@@ -1,4 +1,4 @@
-class cfgPatches
+class CfgPatches
 {
   class AET_F_remalAlGhaib_I_Tura_nomas
   {
@@ -10,7 +10,7 @@ class cfgPatches
   };
 };
 
-class cfgFactionClasses
+class CfgFactionClasses
 {
   class AET_F_remalAlGhaib_I_Tura_nomas
   {
@@ -22,7 +22,7 @@ class cfgFactionClasses
 };
 
 
-class cfgWeapons
+class CfgWeapons
 {
   class arifle_Galat_lxWS;
   class arifle_Galat_worn_lxWS;
@@ -102,7 +102,7 @@ class cfgWeapons
 
 };
 
-class cfgVehicles
+class CfgVehicles
 {
   class I_SFIA_enforcer_lxWS;
   class I_SFIA_medic2_lxWS;
@@ -409,8 +409,8 @@ class cfgVehicles
 
 };
 
-//////////////// Paste cfgGroups after this line //////////////// 
-class cfgGroups
+//////////////// Paste CfgGroups after this line //////////////// 
+class CfgGroups
 {  
   class INDEP
   {

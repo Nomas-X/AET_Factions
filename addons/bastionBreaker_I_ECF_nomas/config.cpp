@@ -1,4 +1,4 @@
-class cfgPatches
+class CfgPatches
 {
   class AET_F_bastionBreaker_I_ECF_nomas
   {
@@ -10,7 +10,7 @@ class cfgPatches
   };
 };
 
-class cfgFactionClasses
+class CfgFactionClasses
 {
   class AET_F_bastionBreaker_I_ECF_nomas
   {
@@ -22,7 +22,7 @@ class cfgFactionClasses
 };
 
 
-class cfgWeapons
+class CfgWeapons
 {
   class arifle_Katiba_F;
   class SC_MPML;
@@ -316,7 +316,7 @@ class cfgWeapons
 
 };
 
-class cfgVehicles
+class CfgVehicles
 {
   class I_soldier_F;
   class I_medic_F;
@@ -1083,8 +1083,8 @@ class cfgVehicles
 
 };
 
-//////////////// Paste cfgGroups after this line //////////////// 
-class cfgGroups
+//////////////// Paste CfgGroups after this line //////////////// 
+class CfgGroups
 {  
   class INDEP
   {

@@ -1,4 +1,4 @@
-class cfgPatches
+class CfgPatches
 {
   class AET_F_mapleSyrup_I_VLF_nomas
   {
@@ -10,7 +10,7 @@ class cfgPatches
   };
 };
 
-class cfgFactionClasses
+class CfgFactionClasses
 {
   class AET_F_mapleSyrup_I_VLF_nomas
   {
@@ -22,7 +22,7 @@ class cfgFactionClasses
 };
 
 
-class cfgWeapons
+class CfgWeapons
 {
   class UK3CB_RK62;
   class rhs_weap_makarov_pm;
@@ -112,7 +112,7 @@ class cfgWeapons
 
 };
 
-class cfgVehicles
+class CfgVehicles
 {
   class I_E_Soldier_AAR_F;
   class UK3CB_PLM_B_B_Sidor_RIF_01;
@@ -862,9 +862,9 @@ class cfgVehicles
 
 };
 
-//////////////// Paste cfgGroups after this line //////////////// 
+//////////////// Paste CfgGroups after this line //////////////// 
 
-class cfgGroups
+class CfgGroups
 {  
   class INDEP
   {
